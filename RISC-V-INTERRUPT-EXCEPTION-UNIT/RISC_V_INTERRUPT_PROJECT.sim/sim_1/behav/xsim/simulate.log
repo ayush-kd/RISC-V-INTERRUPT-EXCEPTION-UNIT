@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+PASS: mcause=80000007  mepc=00001000  mtval=00000000
+PASS: mcause=80000003  mepc=00002000  mtval=00000000
+PASS: mcause=8000000b  mepc=00003000  mtval=00000000
+PASS: mcause=00000002  mepc=00004000  mtval=deadbeef
+PASS: mcause=0000000b  mepc=00005000  mtval=00000000
+PASS: mcause=00000003  mepc=00006000  mtval=00000000
+---------------------------------------------
+ALL RISC-V TRAP TESTS PASSED
+---------------------------------------------
+$finish called at time : 495 ns : File "C:/Vivado Files/RISC_V_INTERRUPT_PROJECT/RISC_V_INTERRUPT_PROJECT/RISC_V_INTERRUPT_PROJECT.srcs/sim_1/new/complete_tb.v" Line 385
